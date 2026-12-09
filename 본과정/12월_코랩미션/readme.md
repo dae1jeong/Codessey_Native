@@ -1,0 +1,1 @@
+https://www.figma.com/design/LrAQfWX5CLYcVwjWmJYpMo/rate_go_prototype?node-id=0-1&t=tDk0arUigtuJwWMf-1
